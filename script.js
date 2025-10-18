@@ -17,3 +17,7 @@ let misol4 = +prompt("10 / 2 =")
 console.log(`10 * 2 = 0. Sizning javobingiz ${misol4}`)
 
 let tekshirish = alert('Consoleda tekshiring!')
+
+let number1 = +prompt('Birinchi soni kirgizing')
+let number2 = +prompt('Ikkinchi soni kirgizing')
+let number3 = +prompt('Uchinchi soni kirgizing')
